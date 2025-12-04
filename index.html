@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clock App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="tabs">
+    <button class="tab-btn active" onclick="openTab('clock')">Clock</button>
+    <button class="tab-btn" onclick="openTab('alarm')">Alarm</button>
+    <button class="tab-btn" onclick="openTab('stopwatch')">Stopwatch</button>
+    <button class="tab-btn" onclick="openTab('timer')">Timer</button>
+</div>
+
+<!-- CLOCK -->
+<div id="clock" class="tab-content active">
+    <h1 id="liveClock">00:00:00</h1>
+</div>
+
+<!-- ALARM -->
+<div id="alarm" class="tab-content">
+    <h2>Set Alarm</h2>
+    <input type="time" id="alarmTime">
+    <button onclick="setAlarm()">Set Alarm</button>
+    <p id="alarmStatus"></p>
+</div>
+
+<!-- STOPWATCH -->
+<div id="stopwatch" class="tab-content">
+    <h2>Stopwatch</h2>
+    <h1 id="swDisplay">00:00:00</h1>
+    <button onclick="startSW()">Start</button>
+    <button onclick="stopSW()">Stop</button>
+    <button onclick="resetSW()">Reset</button>
+</div>
+
+<!-- TIMER -->
+<div id="timer" class="tab-content">
+    <h2>Timer</h2>
+    <input type="number" id="timerInput" placeholder="Seconds">
+    <h1 id="timerDisplay">00</h1>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+</div>
+
+<audio id="alarmSound" src="alarm.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

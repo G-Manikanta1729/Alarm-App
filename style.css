@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    background: #111827;
+    padding: 10px 0;
+}
+
+.tab-btn {
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.tab-btn.active {
+    border-bottom: 2px solid #3b82f6;
+}
+
+.tab-content {
+    display: none;
+    padding: 30px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+input[type="time"],
+input[type="number"] {
+    padding: 10px;
+    font-size: 18px;
+    width: 150px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: #3b82f6;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #2563eb;
+}
